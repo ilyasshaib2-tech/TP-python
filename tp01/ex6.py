@@ -1,4 +1,3 @@
-# Exercice 6 - Informations personnelles
 prenom = input("Prénom : ")
 nom = input("Nom : ")
 age = int(input("Âge : "))

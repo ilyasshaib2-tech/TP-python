@@ -1,4 +1,3 @@
-# Exercice 13 - Calcul du prix à payer
 quantite = int(input("Quantité achetée : "))
 prix_unitaire = float(input("Prix unitaire : "))
 prix_total = quantite * prix_unitaire

@@ -1,4 +1,3 @@
-# Exercice 11 - Rectangle
 longueur = float(input("Longueur du rectangle : "))
 largeur = float(input("Largeur du rectangle : "))
 aire = longueur * largeur
