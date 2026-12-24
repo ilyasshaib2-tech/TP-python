@@ -1,7 +1,8 @@
-x=input("ecrire un phrase : ")
-s=1
-for i in (x):
-    if i==" ":
-        s=s+1
-
-print("le nombre de mots dans la phrase est :", s)
+N=int(input("entrer un nombre : "))
+s=0
+for i in range(1,N+1):
+   s=s+(1/i)
+if N<0:
+    print("le nombre doit etre positif")
+else:
+    print("la somme des N premiers termes de la serie est : ",s)
