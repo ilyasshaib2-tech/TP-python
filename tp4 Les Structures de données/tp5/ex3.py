@@ -6,7 +6,7 @@ print("2. Minuscules :", phrase.lower())
 print("3. Nombre de caractères :", len(phrase))
 mots = phrase.split()
 print("4. Nombre de mots :", len(mots))
-voyelles = "aeiouyàâäéèêëîïôöùûüÿ"
+voyelles = "aeiouy"
 nb_voyelles = 0
 for c in phrase.lower():
     if c in voyelles:
