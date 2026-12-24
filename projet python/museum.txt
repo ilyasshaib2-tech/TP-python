@@ -1,0 +1,5 @@
+INV001|Mona Lisa|Leonardo da Vinci|Renaissance|Peinture|850000000
+INV002|La Nuit étoilée|Vincent van Gogh|Post-impressionnisme|Peinture|100000000
+INV003|Le Penseur|Auguste Rodin|Époque moderne|Sculpture|15000000
+INV004|Poignard berbère|Artisan inconnu|XIXe siècle|Arme ancienne|5000
+INV005|David|Michelangelo|Renaissance|Sculpture|120000000
