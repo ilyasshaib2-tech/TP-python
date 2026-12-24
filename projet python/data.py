@@ -20,8 +20,6 @@ if os.path.exists(file_path):
             if line != "":
                 p = line.split("|")
                 value = float(p[5])
-                if value.is_integer():
-                    value = int(value)
                 artifacts.append({
                     "inventory_id": p[0],
                     "title": p[1],

@@ -39,8 +39,6 @@ def main():
                 }
                 try:
                     value = float(input("Valeur estimée : "))
-                    if value.is_integer():
-                        value = int(value)
                     new_artifact["estimated_value"] = value
                     add_artifact(new_artifact)
                 except ValueError:
