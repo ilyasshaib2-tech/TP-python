@@ -73,5 +73,4 @@ def main():
                 print("Choix invalide, réessayez.")
 
 
-if __name__ == "__main__":
     main()
